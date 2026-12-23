@@ -48,10 +48,28 @@
   margin-top: 0.75rem;
 }
 
+/* Two stones of different heights, both standing on the kerb. */
+.pictures {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(0.75rem, 1.5vw, 1.25rem);
+  align-items: end;
+}
+
+.photo,
+.film {
+  overflow: hidden;
+  border-radius: 50vw 50vw 0 0;
+}
+
+.photo {
+  width: 100%;
+  height: clamp(12rem, 22vw, 18rem);
+  object-fit: cover;
+}
+
 .film {
   height: clamp(17rem, 31vw, 25.5rem);
-  overflow: hidden;
-  border-radius: 13rem 13rem 0 0;
 }
 
 @media (max-width: 54rem) {
@@ -60,9 +78,11 @@
     gap: 0;
   }
 
+  .photo {
+    height: 46vw;
+  }
+
   .film {
-    height: auto;
-    aspect-ratio: 4 / 3;
-    border-radius: 50vw 50vw 0 0;
+    height: 60vw;
   }
 }

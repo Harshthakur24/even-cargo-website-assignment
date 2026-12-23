@@ -4,38 +4,33 @@ export function Philosophy() {
   return (
     <section className={styles.philosophy} aria-labelledby="philosophy-title">
       <div className="wrap">
-        <div className={styles.intro}>
-          <h2 id="philosophy-title">Our philosophy</h2>
-          <p>
-            We believe that training alone cannot create sustainable employment. Women
-            need access to mobility, relevant skills and actual employment
-            opportunities.
-          </p>
-        </div>
+        <p className="section-label">Our philosophy</p>
+        <h2 id="philosophy-title" className={styles.sum}>
+          Mobility <span>+</span> Skills <span>=</span>{" "}
+          <strong>Dignified Livelihoods</strong>
+        </h2>
+        <p className={styles.belief}>
+          We believe that training alone cannot create sustainable employment. Women
+          need access to mobility, relevant skills and actual employment opportunities.
+        </p>
 
-        <div className={styles.sum}>
+        <dl className={styles.terms}>
           <div>
-            <h3>Mobility</h3>
-            <p>Making transportation and mobility accessible to women.</p>
+            <dt>Mobility</dt>
+            <dd>Making transportation and mobility accessible to women.</dd>
           </div>
-          <span className={styles.sign} role="img" aria-label="plus">
-            +
-          </span>
           <div>
-            <h3>Skills</h3>
-            <p>
+            <dt>Skills</dt>
+            <dd>
               Building capabilities relevant to today&rsquo;s and tomorrow&rsquo;s
               workforce.
-            </p>
+            </dd>
           </div>
-          <span className={styles.sign} role="img" aria-label="equals">
-            =
-          </span>
-          <div className={styles.result}>
-            <h3>Dignified Livelihoods</h3>
-            <p>Connecting women to meaningful employment and income opportunities.</p>
+          <div>
+            <dt>Dignified Livelihoods</dt>
+            <dd>Connecting women to meaningful employment and income opportunities.</dd>
           </div>
-        </div>
+        </dl>
       </div>
     </section>
   );

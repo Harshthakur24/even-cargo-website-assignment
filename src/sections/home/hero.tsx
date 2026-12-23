@@ -1,3 +1,5 @@
+import Image from "next/image";
+import ridersSettingOff from "@/assets/photos/riders-setting-off.jpg";
 import { ButtonLink } from "@/components/button-link";
 import { Kerb } from "@/components/kerb";
 import { LoopingVideo } from "@/components/looping-video";
@@ -31,11 +33,21 @@ export function Hero() {
               </ButtonLink>
             </div>
           </div>
-          <div className={styles.film}>
-            <LoopingVideo
-              name="ride"
-              label="An Even Cargo delivery associate in a helmet riding a red scooter through city traffic"
+          <div className={styles.pictures}>
+            <Image
+              className={styles.photo}
+              src={ridersSettingOff}
+              alt="Four women in helmets on red and black scooters, ready to leave from a dusty truck yard"
+              sizes="(max-width: 54rem) 40vw, 270px"
+              placeholder="blur"
+              priority
             />
+            <div className={styles.film}>
+              <LoopingVideo
+                name="ride"
+                label="An Even Cargo delivery associate in a helmet riding a red scooter through city traffic"
+              />
+            </div>
           </div>
         </div>
       </div>

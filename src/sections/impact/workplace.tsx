@@ -21,6 +21,14 @@ export function Workplace() {
         </p>
 
         <div className={styles.findings}>
+          <p>
+            <strong className="figure">{losses.display}</strong>{" "}
+            <span>{losses.label}</span>
+          </p>
+          <p>
+            <strong className="figure">{success.display}</strong>{" "}
+            <span>{success.label}</span>
+          </p>
           <div className={styles.customers}>
             <p>
               <strong className="figure">{customers.display}</strong>{" "}
@@ -34,14 +42,6 @@ export function Workplace() {
             sizes="(max-width: 54rem) 100vw, 560px"
             placeholder="blur"
           />
-          <p>
-            <strong className="figure">{losses.display}</strong>{" "}
-            <span>{losses.label}</span>
-          </p>
-          <p>
-            <strong className="figure">{success.display}</strong>{" "}
-            <span>{success.label}</span>
-          </p>
         </div>
 
         <p className={styles.conclusion}>
