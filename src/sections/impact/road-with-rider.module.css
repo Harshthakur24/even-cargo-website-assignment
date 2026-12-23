@@ -1,0 +1,56 @@
+.frame {
+  position: absolute;
+  top: calc(var(--sign) + var(--post) + 0.9rem);
+  right: 0;
+  left: 0;
+  height: var(--row);
+}
+
+.frame svg {
+  overflow: visible;
+}
+
+.frame > svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+}
+
+.tarmac,
+.line {
+  vector-effect: non-scaling-stroke;
+}
+
+.tarmac {
+  stroke: var(--tarmac);
+  stroke-width: 30;
+}
+
+.line {
+  stroke: var(--white);
+  stroke-width: 3;
+  stroke-dasharray: 22 16;
+}
+
+.rider {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+
+.rider svg {
+  position: absolute;
+  bottom: -0.35rem;
+  left: -3.4rem;
+  width: 6.8rem;
+  max-width: none;
+}
+
+@media (max-width: 54rem) {
+  .frame {
+    display: none;
+  }
+}

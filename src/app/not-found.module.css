@@ -1,0 +1,23 @@
+.lost {
+  padding-block: clamp(3rem, 9vw, 8rem);
+}
+
+.lost h1 {
+  max-width: 12ch;
+  color: var(--blue);
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 800;
+  font-stretch: 85%;
+  line-height: 0.92;
+}
+
+.lost p {
+  margin-block: 1.5rem 2rem;
+  font-size: var(--text-lead);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}

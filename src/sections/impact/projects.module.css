@@ -1,0 +1,52 @@
+.projects {
+  --label: var(--amber);
+  --focus: var(--amber);
+  padding-block: var(--section);
+  background: var(--tarmac);
+  color: var(--white);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 5fr);
+  gap: 1.5rem clamp(2rem, 5vw, 5rem);
+  align-items: end;
+}
+
+.intro h2 {
+  max-width: 17ch;
+}
+
+.intro > p,
+.list > li > p:last-child {
+  color: #cfd7e0;
+}
+
+.list {
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 5fr);
+  gap: 1rem clamp(1.5rem, 4vw, 4rem);
+  padding-block: 2.25rem;
+  border-top: 1px solid #56616e;
+}
+
+.year {
+  color: var(--amber);
+  font-size: clamp(4rem, 7vw, 6.5rem);
+}
+
+.title {
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+@media (max-width: 54rem) {
+  .intro,
+  .list li {
+    grid-template-columns: 1fr;
+  }
+}

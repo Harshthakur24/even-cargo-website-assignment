@@ -1,0 +1,42 @@
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 3rem clamp(2rem, 7vw, 7rem);
+  align-items: start;
+  padding-block: clamp(2rem, 5vw, 4.5rem) var(--section);
+}
+
+.intro h1 {
+  color: var(--blue);
+  font-size: clamp(3.2rem, 7.4vw, 6.75rem);
+  font-weight: 800;
+  font-stretch: 85%;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  max-width: 26rem;
+  margin-top: 1.5rem;
+  font-size: var(--text-lead);
+  line-height: 1.35;
+}
+
+.intro address {
+  display: grid;
+  justify-items: start;
+  gap: 0.6rem;
+  margin-top: 2.5rem;
+  font-style: normal;
+}
+
+.intro address a {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+@media (max-width: 54rem) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}

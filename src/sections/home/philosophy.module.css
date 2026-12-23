@@ -1,0 +1,75 @@
+.philosophy {
+  padding-block: var(--section);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 1rem clamp(1.5rem, 4vw, 4rem);
+  align-items: baseline;
+}
+
+.intro h2 {
+  font-size: var(--text-h3);
+}
+
+.intro p {
+  max-width: 40rem;
+  font-size: var(--text-lead);
+  line-height: 1.4;
+}
+
+.sum {
+  display: grid;
+  grid-template-columns: auto auto auto auto minmax(0, 1fr);
+  gap: 0 clamp(1rem, 2.4vw, 2.25rem);
+  margin-top: clamp(3rem, 6vw, 5.5rem);
+}
+
+.sum h3,
+.sign {
+  font-size: clamp(2.5rem, 6.1vw, 5.6rem);
+  font-weight: 800;
+  font-stretch: 82%;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.sign {
+  color: var(--amber-mark);
+}
+
+.sum p {
+  max-width: 15rem;
+  margin-top: 1.25rem;
+  color: var(--ink-soft);
+}
+
+.result h3 {
+  color: var(--blue);
+}
+
+.result p {
+  max-width: 20rem;
+}
+
+@media (max-width: 54rem) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .sum {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .sum h3,
+  .sign {
+    font-size: 3.6rem;
+  }
+
+  .sum p {
+    max-width: none;
+    margin-top: 0.4rem;
+  }
+}

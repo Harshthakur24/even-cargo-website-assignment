@@ -1,0 +1,7 @@
+.city {
+  font-family:
+    var(--font-devanagari), var(--font-gurmukhi), var(--font-odia), system-ui,
+    sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+}

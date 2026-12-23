@@ -1,0 +1,49 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3.25rem;
+  padding: 0.4rem 1.5rem 0.3rem;
+  border: 2px solid transparent;
+  border-radius: 0.3rem;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.amber {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+.amber:hover {
+  background: #ffb552;
+}
+
+.ink {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.ink:hover {
+  background: #2e3b4b;
+}
+
+.blue {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.blue:hover {
+  background: var(--blue-deep);
+}
+
+.outline {
+  border-color: currentColor;
+}
+
+.outline:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}

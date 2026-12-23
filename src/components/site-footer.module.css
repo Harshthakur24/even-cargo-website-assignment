@@ -1,0 +1,59 @@
+.footer {
+  --focus: var(--amber);
+  background: var(--tarmac);
+  color: #dfe5ec;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: auto 1.6fr 1fr 1fr;
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  align-items: end;
+  padding-top: 3.5rem;
+}
+
+.grid > :not(.stone) {
+  padding-bottom: 3rem;
+  line-height: 1.9;
+}
+
+/* Stands on the bottom edge of the page like a stone by the road. */
+.stone {
+  padding: 1.75rem 1.5rem 1.5rem;
+  border-radius: 6rem 6rem 0 0;
+  background: var(--white);
+}
+
+.address {
+  font-style: normal;
+}
+
+.footer a {
+  text-decoration-color: #7f8b99;
+}
+
+.footer a:hover {
+  color: var(--amber);
+}
+
+@media (max-width: 54rem) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .address {
+    grid-column: 1 / -1;
+    order: -1;
+    padding-bottom: 0 !important;
+  }
+
+  .stone {
+    grid-column: 1 / -1;
+    order: 1;
+    justify-self: start;
+  }
+
+  .grid > :not(.stone):not(.address) {
+    padding-bottom: 1rem;
+  }
+}

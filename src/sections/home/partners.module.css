@@ -1,0 +1,53 @@
+.partners {
+  padding-block: var(--section);
+}
+
+.partners h2 {
+  max-width: 14ch;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: 1rem 2rem;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--rule);
+}
+
+.group h3 {
+  padding-top: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+/* Set like registration plates until the approved logos arrive. */
+.group li {
+  padding: 0.6rem 1.05rem 0.45rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.4rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  font-stretch: 80%;
+  line-height: 1.2;
+}
+
+@media (max-width: 54rem) {
+  .group {
+    grid-template-columns: 1fr;
+  }
+
+  .group h3 {
+    padding-top: 0;
+  }
+
+  .group li {
+    font-size: 1.2rem;
+  }
+}

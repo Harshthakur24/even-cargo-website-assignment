@@ -1,0 +1,87 @@
+.workplace {
+  --label: #ffcf8a;
+  --focus: var(--amber);
+  padding-block: var(--section);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.workplace h2 {
+  max-width: 16ch;
+}
+
+.lead {
+  max-width: 38rem;
+  margin-top: 1.5rem;
+  font-size: var(--text-lead);
+  line-height: 1.35;
+}
+
+.findings {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 6fr);
+  gap: clamp(3rem, 5vw, 4.5rem) clamp(2rem, 5vw, 5rem);
+  align-items: end;
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.findings p {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.findings strong {
+  font-size: clamp(5.5rem, 12vw, 10.5rem);
+}
+
+.findings span {
+  max-width: 28rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.findings img {
+  width: 100%;
+}
+
+.doors {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.light {
+  fill: var(--amber);
+}
+
+.leaf {
+  fill: var(--white);
+}
+
+.handle {
+  fill: var(--ink);
+}
+
+.shut {
+  fill: none;
+  stroke: #9db9dd;
+  stroke-width: 2;
+}
+
+.shutHandle {
+  fill: #9db9dd;
+}
+
+.conclusion {
+  max-width: 44rem;
+  margin-top: clamp(3rem, 6vw, 5rem);
+  font-size: var(--text-lead);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+@media (max-width: 54rem) {
+  .findings {
+    grid-template-columns: 1fr;
+  }
+}

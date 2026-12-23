@@ -1,0 +1,157 @@
+.top {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  background: var(--blue-pale);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3rem clamp(2.5rem, 6vw, 6rem);
+  align-items: end;
+}
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border-radius: 50vw 50vw 0 0;
+}
+
+.photo img {
+  object-fit: cover;
+}
+
+.stone {
+  --width: min(100%, 27rem);
+  height: clamp(24rem, 42vw, 34rem);
+  border-radius: 50vw 50vw 0 0;
+}
+
+.stone > :first-child {
+  flex: 0 0 58%;
+}
+
+.stone > :last-child {
+  padding-top: 1.75rem;
+  font-size: 2.25rem;
+  font-weight: 800;
+  font-stretch: 85%;
+}
+
+.city {
+  padding-top: 2rem;
+  font-size: clamp(3.5rem, 6vw, 5rem);
+}
+
+.intro {
+  align-self: center;
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+}
+
+.intro > a {
+  font-weight: 600;
+}
+
+.intro h1 {
+  margin-top: 1.25rem;
+  font-size: clamp(3.75rem, 2rem + 7vw, 8rem);
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 0.9;
+}
+
+.place {
+  margin-top: 1rem;
+  font-size: var(--text-lead);
+}
+
+.intro blockquote {
+  max-width: 22ch;
+  margin-top: 2.25rem;
+  color: var(--blue);
+  font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-indent: -0.45em;
+  text-wrap: balance;
+}
+
+.waiting {
+  max-width: 34rem;
+  margin-top: 2.25rem;
+  font-size: var(--text-lead);
+  line-height: 1.4;
+}
+
+.narrative {
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+  font-size: 1.35rem;
+  line-height: 1.55;
+}
+
+.narrative p {
+  max-width: 38rem;
+  margin-inline: auto;
+}
+
+.narrative p + p {
+  margin-top: 1.4rem;
+}
+
+.more {
+  --focus: var(--amber);
+  background: var(--tarmac);
+  color: var(--white);
+}
+
+.more > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-block: 2.5rem;
+}
+
+.more a {
+  display: grid;
+  gap: 0.2rem;
+  text-decoration: none;
+}
+
+.more a:last-child {
+  text-align: right;
+}
+
+.more a > span {
+  color: #cfd7e0;
+}
+
+.more strong {
+  font-size: var(--text-h3);
+  line-height: 1.1;
+}
+
+.more a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+}
+
+@media (max-width: 54rem) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    order: -1;
+    padding-bottom: 0;
+  }
+
+  .photo,
+  .stone {
+    width: min(80%, 22rem);
+    margin-inline: auto;
+  }
+
+  .stone {
+    height: 22rem;
+  }
+}

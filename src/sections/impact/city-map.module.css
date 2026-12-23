@@ -1,0 +1,94 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.5rem;
+  margin-top: 2rem;
+}
+
+.list button {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0;
+  border: 0;
+  border-bottom: 1px solid #b7c2cf;
+  background: none;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  cursor: default;
+}
+
+.list button span {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.list button[aria-pressed="true"] {
+  border-bottom-color: var(--ink);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.map {
+  width: 100%;
+  max-height: 46rem;
+}
+
+.outline {
+  fill: #d3dbe4;
+  stroke: var(--mist);
+  stroke-width: 1;
+}
+
+.pin {
+  fill: var(--blue);
+  stroke: var(--mist);
+  stroke-width: 0.8;
+}
+
+.pin > circle:last-child {
+  fill: var(--white);
+  stroke: none;
+}
+
+.pin .target {
+  fill: transparent;
+  stroke: none;
+  transform: translateY(-10px);
+}
+
+.pin > path {
+  transition: transform 0.15s;
+}
+
+.pin[data-active="true"] {
+  fill: var(--amber);
+  stroke: var(--ink);
+}
+
+.pin[data-active="true"] > path,
+.pin[data-active="true"] > circle:last-child {
+  transform: scale(1.5);
+}
+
+.name {
+  fill: var(--ink);
+  stroke: var(--mist);
+  stroke-width: 5;
+  paint-order: stroke;
+  font-size: 19px;
+  font-weight: 750;
+  pointer-events: none;
+}
+
+@media (max-width: 54rem) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

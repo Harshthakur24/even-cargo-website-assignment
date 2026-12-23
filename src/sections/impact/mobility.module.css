@@ -1,0 +1,99 @@
+.mobility {
+  padding-block: var(--section);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  align-items: end;
+}
+
+.intro img {
+  width: 100%;
+}
+
+.intro h2 {
+  max-width: 15ch;
+}
+
+.lead {
+  max-width: 36rem;
+  margin-top: 1.5rem;
+  font-size: var(--text-lead);
+  line-height: 1.35;
+}
+
+.lanes {
+  display: grid;
+  gap: 2.75rem;
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.lanes p {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  align-items: end;
+}
+
+.lanes strong {
+  font-size: 5.75rem;
+}
+
+.lanes span {
+  max-width: 40rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+/* A hundred marks per row; the share is filled, the rest stays pale. */
+.ticks {
+  height: 1.4rem;
+  margin-top: 1rem;
+  background: linear-gradient(
+    90deg,
+    var(--blue) var(--share),
+    var(--blue-pale) var(--share)
+  );
+  mask: repeating-linear-gradient(90deg, #000 0 0.68%, transparent 0.68% 1%);
+}
+
+.key {
+  margin-top: 1.5rem;
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+
+.conclusion {
+  max-width: 44rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  font-size: var(--text-lead);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+@media (max-width: 54rem) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .lanes p {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .lanes strong {
+    font-size: 4.75rem;
+  }
+
+  .lanes span {
+    font-size: 1.2rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .ticks {
+    forced-color-adjust: none;
+  }
+}

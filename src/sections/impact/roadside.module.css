@@ -1,0 +1,58 @@
+.controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-block: 2rem;
+}
+
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.3rem;
+  background: none;
+  cursor: pointer;
+}
+
+.controls button:first-child svg {
+  transform: scaleX(-1);
+}
+
+.controls button:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.controls path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.road {
+  display: flex;
+  overflow-x: auto;
+  padding-inline: max(0rem, max(var(--gutter), (100% - var(--page)) / 2) - 2rem);
+  /* Kerb and tarmac scroll with the stones, so both live on the scroller. */
+  background:
+    repeating-linear-gradient(100deg, var(--ink) 0 3.75rem, var(--white) 3.75rem 7.5rem)
+      0 19rem / 100% 1.1rem no-repeat local,
+    linear-gradient(transparent 19rem, var(--tarmac) 19rem) local;
+  color: var(--white);
+  scroll-snap-type: x proximity;
+  scrollbar-color: #7f8b99 var(--tarmac);
+}
+
+.road:focus-visible {
+  outline-offset: -3px;
+}
+
+.road > li {
+  flex: none;
+  width: 17.5rem;
+  scroll-snap-align: center;
+}

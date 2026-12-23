@@ -1,0 +1,68 @@
+.hero {
+  --focus: var(--amber);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.title {
+  padding-top: clamp(2.25rem, 4.5vw, 3.75rem);
+  font-size: clamp(2.9rem, 9.6vw, 8.6rem);
+  font-weight: 800;
+  font-stretch: 88%;
+  line-height: 0.91;
+  letter-spacing: -0.03em;
+}
+
+.title span {
+  display: block;
+}
+
+.title span:last-child {
+  color: var(--amber);
+}
+
+.lower {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: end;
+  margin-top: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.copy {
+  display: grid;
+  gap: 1rem;
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.tagline {
+  font-size: var(--text-lead);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+}
+
+.film {
+  height: clamp(17rem, 31vw, 25.5rem);
+  overflow: hidden;
+  border-radius: 13rem 13rem 0 0;
+}
+
+@media (max-width: 54rem) {
+  .lower {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .film {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: 50vw 50vw 0 0;
+  }
+}

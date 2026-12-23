@@ -1,0 +1,38 @@
+.closing {
+  padding-block: var(--section) clamp(3.5rem, 7vw, 6rem);
+  background: var(--amber);
+}
+
+.closing h2 {
+  max-width: 17ch;
+  font-size: clamp(2.8rem, 7.6vw, 7rem);
+  font-weight: 800;
+  font-stretch: 85%;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.lower {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem 4rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.copy {
+  max-width: 32rem;
+  font-size: var(--text-lead);
+  line-height: 1.35;
+}
+
+.copy p + p {
+  margin-top: 0.75rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}

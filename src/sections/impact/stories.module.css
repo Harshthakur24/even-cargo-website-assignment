@@ -1,0 +1,88 @@
+.stories {
+  overflow: hidden;
+  padding-top: var(--section);
+  background: var(--blue-pale);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 1.5rem clamp(2rem, 5vw, 5rem);
+  align-items: end;
+}
+
+.stone {
+  --width: 13.5rem;
+  position: relative;
+  height: 19rem;
+  margin-inline: auto;
+}
+
+.stone > :first-child {
+  height: 47%;
+  overflow: hidden;
+}
+
+.stone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stone h3 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  font-stretch: 85%;
+}
+
+.stone p {
+  margin-top: 0.3rem;
+}
+
+/* The whole stone is the link, not just the name on it. */
+.stone a {
+  text-decoration: none;
+}
+
+.stone a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.stone:hover a {
+  text-decoration: underline;
+  text-decoration-thickness: 0.1em;
+}
+
+.stone a:focus-visible {
+  outline: none;
+}
+
+.stone a:focus-visible::after {
+  outline: 4px solid var(--blue);
+  outline-offset: -4px;
+}
+
+.local {
+  padding-top: 1.25rem;
+  font-size: 2rem;
+}
+
+.stories blockquote {
+  padding: 2.6rem 1.25rem 2.25rem;
+  font-size: 1.4rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.stories li:not(:has(blockquote)) {
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 54rem) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,22 @@
+.stone {
+  --width: 13rem;
+  display: flex;
+  flex-direction: column;
+  width: var(--width);
+  overflow: hidden;
+  border-radius: calc(var(--width) / 2) calc(var(--width) / 2) 0 0;
+  background: var(--white);
+  color: var(--ink);
+  text-align: center;
+}
+
+.cap {
+  display: grid;
+  place-items: center;
+  min-height: calc(var(--width) * 0.52);
+  background: var(--amber);
+}
+
+.face {
+  padding: 1rem 0.75rem 1.4rem;
+}

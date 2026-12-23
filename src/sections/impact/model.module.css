@@ -1,0 +1,151 @@
+.model {
+  padding-block: var(--section);
+  overflow: hidden;
+  background: var(--mist);
+}
+
+.model h2 {
+  max-width: 21ch;
+}
+
+.lead {
+  margin-top: 1.5rem;
+  font-size: var(--text-lead);
+}
+
+.route {
+  --sign: 6.75rem;
+  --post: 2.5rem;
+  --row: 20.5rem;
+  position: relative;
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: var(--row);
+  gap: 0 clamp(2rem, 6vw, 6rem);
+}
+
+/* The road doubles back, so the second row runs right to left. */
+.steps li:nth-child(4) {
+  grid-area: 2 / 3;
+}
+
+.steps li:nth-child(5) {
+  grid-area: 2 / 2;
+}
+
+.steps li:nth-child(6) {
+  grid-area: 2 / 1;
+}
+
+/* Blue disc, white pictogram: how Indian roads sign an instruction. */
+.post {
+  position: relative;
+  width: var(--sign);
+  height: calc(var(--sign) + var(--post));
+}
+
+.post::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 3px);
+  width: 6px;
+  height: var(--post);
+  background: #8a96a3;
+}
+
+.post svg {
+  width: var(--sign);
+  height: var(--sign);
+  padding: 1.15rem;
+  border: 4px solid var(--white);
+  border-radius: 50%;
+  outline: 2px solid var(--blue);
+  background: var(--blue);
+  fill: var(--white);
+}
+
+.cut,
+.limb,
+.strap {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cut {
+  stroke: var(--blue);
+  stroke-width: 3;
+}
+
+.limb {
+  stroke: var(--white);
+  stroke-width: 5.5;
+}
+
+.strap {
+  stroke: var(--white);
+  stroke-width: 3;
+}
+
+.hole {
+  fill: var(--blue);
+}
+
+.steps p {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 19rem;
+  margin-top: 3.25rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.steps strong {
+  color: var(--blue);
+  font-size: 2.25rem;
+  font-weight: 800;
+  font-stretch: 78%;
+  line-height: 0.9;
+}
+
+@media (max-width: 54rem) {
+  .steps {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    gap: 1.75rem;
+  }
+
+  .steps li:nth-child(n) {
+    display: grid;
+    grid-area: auto;
+    grid-template-columns: 5rem 1fr;
+    gap: 1.25rem;
+    align-items: center;
+  }
+
+  .route {
+    --sign: 5rem;
+    --post: 0rem;
+  }
+
+  .post svg {
+    padding: 0.8rem;
+  }
+
+  .steps p {
+    margin-top: 0;
+  }
+
+  .steps::before {
+    content: "";
+    position: absolute;
+    inset: 2.5rem auto 2.5rem 2.35rem;
+    border-left: 5px dashed #8a96a3;
+  }
+}

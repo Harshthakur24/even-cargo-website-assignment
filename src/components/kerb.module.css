@@ -1,0 +1,11 @@
+/* The black and white painted kerb that edges most Indian city roads. */
+.kerb {
+  --block: clamp(2.25rem, 4.5vw, 4rem);
+  height: clamp(0.8rem, 1.3vw, 1.15rem);
+  background: repeating-linear-gradient(
+    100deg,
+    var(--ink) 0 var(--block),
+    var(--white) var(--block) calc(2 * var(--block))
+  );
+  border-block: 1px solid var(--ink);
+}

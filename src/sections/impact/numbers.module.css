@@ -1,0 +1,78 @@
+.numbers {
+  padding-block: var(--section);
+  background: var(--mist);
+}
+
+.numbers h2 {
+  font-size: var(--text-h3);
+}
+
+.headline {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem clamp(2rem, 5vw, 5rem);
+  align-items: end;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.headline p {
+  display: grid;
+  grid-template-rows: auto 5.5rem;
+  gap: 1.25rem;
+}
+
+.headline strong {
+  font-size: clamp(5rem, 11vw, 10rem);
+}
+
+.headline .placed strong {
+  color: var(--blue);
+  font-size: clamp(7rem, 20vw, 18.5rem);
+}
+
+.headline span {
+  max-width: 24rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.footprint {
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.cities {
+  display: flex;
+  align-items: baseline;
+  gap: 0.2em;
+  font-size: clamp(3rem, 6vw, 5rem);
+}
+
+.cities span {
+  font-size: clamp(7rem, 13vw, 12rem);
+}
+
+.cities + p {
+  margin-top: 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.note {
+  margin-top: 0.35rem;
+  color: var(--ink-soft);
+}
+
+.present {
+  fill: #a9c4e6;
+}
+
+@media (max-width: 54rem) {
+  .headline {
+    grid-template-columns: 1fr;
+  }
+
+  .headline p {
+    grid-template-rows: auto auto;
+  }
+}
